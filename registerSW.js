@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/corte-nobre-app/sw.js', { scope: '/corte-nobre-app/' })})}
